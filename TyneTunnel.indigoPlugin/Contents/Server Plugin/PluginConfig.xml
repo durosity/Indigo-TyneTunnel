@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PluginConfig>
+	<Field id="showDebugInfo" type="checkbox" defaultValue="false">
+		<Label>Show Debug Info in Event Log</Label>
+	</Field>
+</PluginConfig>

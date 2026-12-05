@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Devices>
+
+	<Device type="custom" id="tt2Account">
+		<Name>TT2 Account</Name>
+		<ConfigUI>
+			<Field id="email" type="textfield">
+				<Label>Email Address</Label>
+			</Field>
+			<Field id="password" type="textfield" secure="true">
+				<Label>Password</Label>
+			</Field>
+			<Field id="pollingInterval" type="menu" defaultValue="30">
+				<Label>Polling Interval</Label>
+				<List>
+					<Option value="10">Every 10 minutes</Option>
+					<Option value="30">Every 30 minutes</Option>
+					<Option value="60">Every hour</Option>
+					<Option value="360">Every 6 hours</Option>
+				</List>
+			</Field>
+			<Field id="lowBalanceThreshold" type="textfield" defaultValue="1000">
+				<Label>Low Balance Alert (pence)</Label>
+				<Description>Trigger low balance state when balance drops below this value in pence (e.g. 1000 = £10.00)</Description>
+			</Field>
+		</ConfigUI>
+		<States>
+			<State id="displayState">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Display State</TriggerLabel>
+				<ControlPageLabel>Balance</ControlPageLabel>
+			</State>
+			<State id="balance">
+				<ValueType>Number</ValueType>
+				<TriggerLabel>Balance (pence)</TriggerLabel>
+				<ControlPageLabel>Balance (pence)</ControlPageLabel>
+			</State>
+			<State id="balancePounds">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Balance (£)</TriggerLabel>
+				<ControlPageLabel>Balance (£)</ControlPageLabel>
+			</State>
+			<State id="accountLabel">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Account Label</TriggerLabel>
+				<ControlPageLabel>Account Label</ControlPageLabel>
+			</State>
+			<State id="accountReference">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Account Reference</TriggerLabel>
+				<ControlPageLabel>Reference</ControlPageLabel>
+			</State>
+			<State id="lowBalance">
+				<ValueType>Boolean</ValueType>
+				<TriggerLabel>Low Balance</TriggerLabel>
+				<ControlPageLabel>Low Balance</ControlPageLabel>
+			</State>
+			<State id="lastUpdated">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Last Updated</TriggerLabel>
+				<ControlPageLabel>Last Updated</ControlPageLabel>
+			</State>
+			<State id="status">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Status</TriggerLabel>
+				<ControlPageLabel>Status</ControlPageLabel>
+			</State>
+		</States>
+		<UiDisplayStateId>displayState</UiDisplayStateId>
+	</Device>
+
+</Devices>

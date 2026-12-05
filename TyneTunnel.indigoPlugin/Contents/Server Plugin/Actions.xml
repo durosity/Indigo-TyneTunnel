@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Actions>
+
+	<Action id="refreshAccount" deviceFilter="self.tt2Account">
+		<Name>Refresh Account</Name>
+		<CallbackMethod>refreshAccount</CallbackMethod>
+	</Action>
+
+</Actions>
