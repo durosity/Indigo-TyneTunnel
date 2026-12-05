@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.3 — 2026-12-05
+
+- Added `CFBundleURLTypes` to Info.plist (links the plugin to its GitHub repo; required for Indigo Plugin Store submission)
+- No functional changes
+
 ## v0.2.2 — 2026-06-06
 
 - Fixed password field to display as masked/hidden in device configuration UI
